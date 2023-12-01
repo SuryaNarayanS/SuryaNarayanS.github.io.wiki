@@ -1,2 +1,2 @@
 Welcome to the SuryaNarayanS.github.io wiki!
-![A picture of suryanarayans](.images/WIN_20231130_21_02_44_Pro.jpg)
+![A picture of suryanarayans](![WIN_20231130_21_02_44_Pro](https://github.com/SuryaNarayanS/SuryaNarayanS.github.io/assets/88421462/546c89c8-b9c4-4ed0-a8e7-15dadf4f6d71))
